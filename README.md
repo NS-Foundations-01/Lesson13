@@ -143,3 +143,4 @@
 - Mijoz chiqib ketganda xona yana bo‘sh holatga qaytsin.
 
 **Ishlatiladigan mavzular:** list, dict, for, while, if-else, function.
+    
